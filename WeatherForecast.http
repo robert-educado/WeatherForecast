@@ -1,0 +1,6 @@
+@WeatherForecast_HostAddress = https://localhost:8080
+
+### Hämta alla väderprognoser
+GET {{WeatherForecast_HostAddress}}/weatherforecast/
+Accept: application/json
+
